@@ -1,3 +1,21 @@
+1. Tell me about yourself.
+2. Explain your day-to-day activities in your current project.
+3. Explain your CI/CD pipeline.
+4. What is the difference between a private subnet and a public subnet? 
+5. Where are they used?
+6. What is Prometheus and Grafana? Why are they used?
+7. Explain Auto Scaling and its policies.
+8.What is Infrastructure? 
+9. How do you use Terraform to deploy infrastructure in your project?
+10. Explain CloudWatch, Route 53, and Load Balancer.
+11. What tools are you using in your project?
+12. What is the difference between a Security Group and NACL?
+13. Explain Terraform state file and why it is important.
+14. What is a Terraform backend? Why do we use it?
+15. Explain the basic Jenkins CI/CD workflow.
+16. What is Docker and why is it used in a DevOps environment?
+17. How do you troubleshoot a failed Jenkins pipeline?
+18. How do you monitor AWS resources in your project?
 ➤ Linux & System Administration
 • How do you troubleshoot high CPU or memory usage?
 • Server is reachable but the application isn't. What do you check?
