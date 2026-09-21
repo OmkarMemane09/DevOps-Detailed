@@ -1,3 +1,36 @@
+➤ Linux & System Administration
+• How do you troubleshoot high CPU or memory usage?
+• Server is reachable but the application isn't. What do you check?
+• How do you troubleshoot disk and network issues?
+
+➤ CI/CD
+• Pipeline succeeds but deployment fails. Why?
+• How do you implement zero-downtime deployment?
+• Blue-Green vs Canary deployment?
+• How do you safely roll back a failed release?
+
+➤ Docker & Kubernetes
+• Container works locally but fails in production. Why?
+• How do you troubleshoot CrashLoopBackOff?
+• Pods are Running but users get 5xx errors. What do you check?
+• How do you handle a NotReady Kubernetes node?
+
+➤ Terraform & Cloud
+• Terraform shows no drift but infrastructure was changed manually. What now?
+• How do you manage Terraform state safely?
+• EC2 is healthy but the application is unreachable. How do you troubleshoot?
+• How do you design highly available infrastructure?
+
+➤ Monitoring & Production
+• CPU and memory are normal, but latency increased 10x. What do you check?
+• Thousands of alerts fire at once. How do you find the real problem?
+• Logs look normal but users are reporting failures. What next?
+• How do you perform Root Cause Analysis?
+
+➤ DevOps Architecture
+• How would you design a highly available CI/CD platform?
+• How would you handle disaster recovery?
+• How would you design centralized monitoring and logging?
 𝗧𝗲𝗿𝗿𝗮𝗳𝗼𝗿𝗺
 1. You have made changes in Terraform, but the plan is showing unexpected resources to be created or destroyed. How would you investigate?
 2. Two Engineers are working with the same Terraform state at the same time. How would you prevent state conflicts?
