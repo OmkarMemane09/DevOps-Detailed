@@ -1,3 +1,20 @@
+𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐑𝐨𝐮𝐧𝐝 (𝟒𝟓–𝟔𝟎 𝐦𝐢𝐧𝐬)
+1. CI/CD pipeline design - explain your multi-env setup (Dev/Stage/Prod).
+2. Jenkins pipeline failing randomly - how would you debug it?
+3. Integrating SonarQube + Trivy + Slack in Jenkins - real-time quality flow.
+4. Docker image too large - how do you optimize it for production?
+5. K8s rolling updates via YAML - zero downtime approach.
+6. Terraform state conflicts - how do you prevent and recover?
+7. Dynamic infra creation + auto-destroy - how would you automate it?
+8. Secrets management - Terraform + AWS Secrets Manager combo.
+9. Centralized monitoring for multi-cluster K8s - your toolchain?
+10. Git branching & release strategy - how do you handle parallel changes?
+
+𝐇𝐑 𝐑𝐨𝐮𝐧𝐝 (𝟏𝟎–𝟏𝟓 𝐦𝐢𝐧𝐬)
+● Production issue resolution example
+● Team collaboration & ownership
+● Global client coordination
+● Career motivation for HCL
 🔹 Jenkins & CI/CD
 
 • How do you design an end-to-end CI/CD pipeline?
