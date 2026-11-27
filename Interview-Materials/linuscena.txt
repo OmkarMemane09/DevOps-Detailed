@@ -1,4 +1,25 @@
-1. What happens when a Linux server boots?
+Q1. Multiple users are logged in. How do you check who is logged in and from where?
+Q2. A file was accidentally deleted and there is no backup. What options do you have?
+Q3. A user cannot log in via SSH. What checks would you perform?
+Q4. The server time is incorrect and causing application issues. How would you fix it?
+Q5. After editing a configuration file, a service won't start. How would you troubleshoot and recover it?
+Q6. A filesystem is mounted but not accessible. What could be the possible reasons?
+Q7. How do you find files larger than 1 GB?
+Q8. How do you schedule a script to run automatically every day?
+Q9. How do you stop a background process?
+Q10. A service is running but not responding. How would you troubleshoot it?
+Q11. How do you restrict a user from switching to root?
+Q12. A file was modified unexpectedly. How would you determine when and by whom it was modified?
+Q13. After patching, a system reboot is required. How do you check uptime and perform a safe reboot?
+Q14. How do you configure a service to start automatically after reboot?
+Q15. You need to copy files securely between two Linux servers. Which method would you use?
+Q16. What is the difference between terminating, killing, and stopping a process?
+Q17. What does it mean to continue a stopped process?
+Q18. How to kill the foreground process?
+Q19. How to kill background process?
+Q20. How do you identify processes consuming high CPU or memory?
+Q21. How do you check swap usage and performance?
+Q22. How do you troubleshoot high I/O wait?1. What happens when a Linux server boots?
 2. What is GRUB?
 3. What is systemd?
 4. What is a Process?
